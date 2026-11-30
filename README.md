@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 71,563 · **Forks**: 24,362 · **Open issues**: 33,550 · **Contributors**: 5,549
+- **Stars**: 71,611 · **Forks**: 24,369 · **Open issues**: 33,550 · **Contributors**: 5,549
 
 ## Totals (cumulative)
 
@@ -57,12 +57,31 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 9 | 64 | 32 | 15 | 19 | 24 |
-| last60d | 2026-09-30 | 17 | 164 | 66 | 60 | 30 | 74 |
-| 90d | 2026-08-31 | 28 | 256 | 83 | 74 | 37 | 117 |
-| last180d | 2026-06-02 | 48 | 419 | 142 | 125 | 55 | 193 |
-| 360d | 2025-12-04 | 93 | 817 | 196 | 248 | 88 | 438 |
-| last720d | 2024-12-09 | 100 | 1738 | 244 | 726 | 188 | 913 |
+| 30d | 2026-10-31 | 9 | 63 | 32 | 15 | 19 | 24 |
+| last60d | 2026-10-01 | 17 | 163 | 66 | 58 | 30 | 74 |
+| 90d | 2026-09-01 | 25 | 255 | 83 | 74 | 36 | 117 |
+| last180d | 2026-06-03 | 48 | 418 | 142 | 125 | 55 | 193 |
+| 360d | 2025-12-05 | 93 | 815 | 196 | 246 | 88 | 438 |
+| last720d | 2024-12-10 | 100 | 1732 | 243 | 726 | 188 | 913 |
+
+## Distribution status
+
+Reported by **179** distros on [repology.org](https://repology.org/project/ansible). **22** are ✅ on the latest upstream release, **116** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `15.0.0` | ✅ latest |
+| Debian 14 | `15.0.0` | ✅ latest |
+| Debian 13 | `12.0.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `13.1.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `9.2.0` | ⚠️ outdated |
+| Arch | `15.0.0` | ✅ latest |
+| Homebrew | `15.0.0` | ✅ latest |
+| Fedora rawhide | `15.0.0` | ✅ latest |
+| Nix unstable | `14.6.0` | ⚠️ outdated |
+| Void | `14.3.1` | ⚠️ outdated |
+| Alpine edge | `15.0.0` | ✅ latest |
+| openSUSE Tumbleweed | `11.13.0` | 🪦 legacy |
 
 ## Improve this data
 
@@ -73,4 +92,4 @@ Install metadata for ansible lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:40:17Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:41:24Z._
