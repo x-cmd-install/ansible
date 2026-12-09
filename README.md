@@ -47,22 +47,41 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 71,814 · **Forks**: 24,377 · **Open issues**: 33,554 · **Contributors**: 5,553
+- **Stars**: 71,823 · **Forks**: 24,379 · **Open issues**: 33,555 · **Contributors**: 5,554
 
 ## Totals (cumulative)
 
-- **Releases**: 283 · **Merged PRs**: 40366 · **Open PRs**: 372 · **Closed issues**: 33017 · **Open issues**: 537 · **Commits**: 55642
+- **Releases**: 283 · **Merged PRs**: 40367 · **Open PRs**: 375 · **Closed issues**: 33017 · **Open issues**: 538 · **Commits**: 55642
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 6 | 42 | 47 | 13 | 17 | 30 |
-| last60d | 2026-10-09 | 17 | 156 | 72 | 59 | 28 | 74 |
-| 90d | 2026-09-09 | 25 | 247 | 97 | 72 | 35 | 118 |
-| last180d | 2026-06-11 | 51 | 405 | 154 | 123 | 53 | 204 |
-| 360d | 2025-12-13 | 92 | 817 | 209 | 243 | 86 | 445 |
-| last720d | 2024-12-18 | 100 | 1745 | 255 | 724 | 185 | 913 |
+| 30d | 2026-11-09 | 6 | 41 | 49 | 13 | 17 | 30 |
+| last60d | 2026-10-10 | 17 | 154 | 73 | 59 | 29 | 74 |
+| 90d | 2026-09-10 | 25 | 243 | 99 | 72 | 36 | 118 |
+| last180d | 2026-06-12 | 46 | 405 | 156 | 123 | 54 | 204 |
+| 360d | 2025-12-14 | 92 | 818 | 212 | 241 | 87 | 445 |
+| last720d | 2024-12-19 | 100 | 1746 | 257 | 724 | 186 | 913 |
+
+## Distribution status
+
+Reported by **180** distros on [repology.org](https://repology.org/project/ansible). **23** are ✅ on the latest upstream release, **118** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `15.1.0` | ✅ latest |
+| Debian 14 | `15.1.0` | ✅ latest |
+| Debian 13 | `12.0.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `13.1.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `9.2.0` | ⚠️ outdated |
+| Arch | `15.1.0` | ✅ latest |
+| Homebrew | `15.1.0` | ✅ latest |
+| Fedora rawhide | `15.1.0` | ✅ latest |
+| Nix unstable | `15.0.0` | ⚠️ outdated |
+| Void | `14.3.1` | ⚠️ outdated |
+| Alpine edge | `15.1.0` | ✅ latest |
+| openSUSE Tumbleweed | `11.13.0` | 🪦 legacy |
 
 ## Improve this data
 
@@ -73,4 +92,4 @@ Install metadata for ansible lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:20:20Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:28:41Z._
