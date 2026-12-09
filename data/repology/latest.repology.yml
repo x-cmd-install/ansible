@@ -46,6 +46,16 @@
     - fabian@affolter-engineering.ch
   licenses:
     - GPL-3.0-or-later
+- repo: crux_38
+  subrepo: contrib
+  srcname: ansible
+  visiblename: ansible
+  version: 14.6.0
+  origversion: null
+  status: outdated
+  summary: Radically simple IT automation
+  maintainers:
+    - tbier@posteo.de
 - repo: alpine_3_19
   subrepo: community
   srcname: ansible
@@ -197,6 +207,32 @@
   version: 14.0.0
   origversion: 14.0.0-r0
   status: outdated
+  summary: Precompiled Python bytecode for ansible
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: ansible
+  binname: ansible
+  visiblename: ansible
+  version: 15.1.0
+  origversion: 15.1.0-r0
+  status: newest
+  summary: core components for Ansible
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: ansible
+  binname: ansible-pyc
+  visiblename: ansible-pyc
+  version: 15.1.0
+  origversion: 15.1.0-r0
+  status: newest
   summary: Precompiled Python bytecode for ansible
   maintainers:
     - seanmcavoy@gmail.com
@@ -207,8 +243,8 @@
   srcname: ansible
   binname: ansible
   visiblename: ansible
-  version: 15.0.0
-  origversion: 15.0.0-r0
+  version: 15.1.0
+  origversion: 15.1.0-r0
   status: newest
   summary: core components for Ansible
   maintainers:
@@ -220,8 +256,8 @@
   srcname: ansible
   binname: ansible-pyc
   visiblename: ansible-pyc
-  version: 15.0.0
-  origversion: 15.0.0-r0
+  version: 15.1.0
+  origversion: 15.1.0-r0
   status: newest
   summary: Precompiled Python bytecode for ansible
   maintainers:
@@ -245,8 +281,8 @@
   srcname: ansible
   binname: ansible
   visiblename: ansible
-  version: 15.0.0
-  origversion: 15.0.0-1
+  version: 15.1.0
+  origversion: 15.1.0-1
   status: newest
   summary: Official assortment of Ansible collections
   licenses:
@@ -256,8 +292,8 @@
   srcname: ansible
   binname: ansible
   visiblename: ansible
-  version: 15.0.0
-  origversion: 15.0.0-1
+  version: 15.1.0
+  origversion: 15.1.0-1
   status: newest
   summary: Official assortment of Ansible collections
   licenses:
@@ -267,9 +303,9 @@
   srcname: ansible
   binname: ansible
   visiblename: ansible
-  version: 13.7.0
-  origversion: 13.7.0-r0
-  status: outdated
+  version: 15.1.0
+  origversion: 15.1.0-r0
+  status: newest
   summary: Configuration management and multinode orchestration framework
   licenses:
     - GPL-3.0-or-later
@@ -278,31 +314,21 @@
   srcname: ansible
   binname: ansible-pycache
   visiblename: ansible-pycache
-  version: 13.7.0
-  origversion: 13.7.0-r0
-  status: outdated
+  version: 15.1.0
+  origversion: 15.1.0-r0
+  status: newest
   summary: Configuration management and multinode orchestration framework (Python bytecode)
   licenses:
     - GPL-3.0-or-later
 - repo: chromebrew
   srcname: ansible
   visiblename: ansible
-  version: 15.0.0
+  version: 15.1.0
   origversion: null
   status: newest
   summary: Ansible is a radically simple IT automation engine that automates cloud provisioning, configuration management, application deployment, intra-service orchestration, and many other IT needs.
   licenses:
     - GPL-3
-- repo: crux_38
-  subrepo: contrib
-  srcname: ansible
-  visiblename: ansible
-  version: 14.6.0
-  origversion: null
-  status: outdated
-  summary: Radically simple IT automation
-  maintainers:
-    - tbier@posteo.de
 - repo: debian_12
   subrepo: bookworm/main
   srcname: ansible
@@ -337,8 +363,8 @@
   binnames:
     - ansible
   visiblename: ansible
-  version: 15.0.0
-  origversion: 15.0.0+dfsg-1
+  version: 15.1.0
+  origversion: 15.1.0+dfsg-1
   status: newest
   maintainers:
     - team+python@tracker.debian.org
@@ -351,14 +377,26 @@
   binnames:
     - ansible
   visiblename: ansible
-  version: 15.0.0
-  origversion: 15.0.0+dfsg-1
+  version: 15.1.0
+  origversion: 15.1.0+dfsg-1
   status: newest
   maintainers:
     - team+python@tracker.debian.org
     - debian@rocketjump.eu
   categories:
     - misc
+- repo: deepin_25
+  subrepo: main
+  srcname: ansible
+  binnames:
+    - ansible
+  visiblename: ansible
+  version: 12.0.0
+  origversion: 12.0.0+dfsg-0+deb13u1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - debian@rocketjump.eu
 - repo: deepin_25
   subrepo: community
   srcname: ansible
@@ -373,26 +411,14 @@
     - debian@rocketjump.eu
   categories:
     - admin
-- repo: deepin_25
-  subrepo: main
-  srcname: ansible
-  binnames:
-    - ansible
-  visiblename: ansible
-  version: 12.0.0
-  origversion: 12.0.0+dfsg-0+deb13u1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - debian@rocketjump.eu
 - repo: devuan_unstable
   subrepo: unstable/main
   srcname: ansible
   binnames:
     - ansible
   visiblename: ansible
-  version: 15.0.0
-  origversion: 15.0.0+dfsg-1
+  version: 15.1.0
+  origversion: 15.1.0+dfsg-1
   status: newest
   maintainers:
     - team+python@tracker.debian.org
@@ -492,20 +518,6 @@
   categories:
     - Unspecified
 - repo: fedora_42
-  subrepo: release
-  srcname: ansible
-  binnames:
-    - ansible
-  visiblename: ansible
-  version: 11.3.0
-  origversion: 11.3.0-1.fc42
-  status: legacy
-  summary: Curated set of Ansible collections included in addition to ansible-core
-  licenses:
-    - GPL-3.0-or-later AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND MPL-2.0 AND PSF-2.0
-  categories:
-    - Unspecified
-- repo: fedora_42
   subrepo: updates
   srcname: ansible
   binnames:
@@ -514,6 +526,20 @@
   version: 11.12.0
   origversion: 11.12.0-1.fc42
   status: outdated
+  summary: Curated set of Ansible collections included in addition to ansible-core
+  licenses:
+    - GPL-3.0-or-later AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND MPL-2.0 AND PSF-2.0
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: ansible
+  binnames:
+    - ansible
+  visiblename: ansible
+  version: 11.3.0
+  origversion: 11.3.0-1.fc42
+  status: legacy
   summary: Curated set of Ansible collections included in addition to ansible-core
   licenses:
     - GPL-3.0-or-later AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND MPL-2.0 AND PSF-2.0
@@ -548,20 +574,6 @@
   categories:
     - Unspecified
 - repo: fedora_44
-  subrepo: release
-  srcname: ansible
-  binnames:
-    - ansible
-  visiblename: ansible
-  version: 13.4.0
-  origversion: 13.4.0-1.fc44
-  status: legacy
-  summary: Curated set of Ansible collections included in addition to ansible-core
-  licenses:
-    - GPL-3.0-or-later AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND MPL-2.0 AND PSF-2.0
-  categories:
-    - Unspecified
-- repo: fedora_44
   subrepo: updates
   srcname: ansible
   binnames:
@@ -575,27 +587,15 @@
     - GPL-3.0-or-later AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND MPL-2.0 AND PSF-2.0
   categories:
     - Unspecified
-- repo: openbsd
-  srcname: sysutils/ansible
-  binname: ansible
-  visiblename: sysutils/ansible
-  version: 15.0.0
-  origversion: null
-  status: newest
-  summary: radically simple IT automation
-  maintainers:
-    - pvk@openbsd.org
-  categories:
-    - sysutils
-- repo: fedora_45
-  subrepo: updates
+- repo: fedora_44
+  subrepo: release
   srcname: ansible
   binnames:
     - ansible
   visiblename: ansible
-  version: 15.0.0~b1
-  origversion: 15.0.0~b1-1.fc45
-  status: outdated
+  version: 13.4.0
+  origversion: 13.4.0-1.fc44
+  status: legacy
   summary: Curated set of Ansible collections included in addition to ansible-core
   licenses:
     - GPL-3.0-or-later AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND MPL-2.0 AND PSF-2.0
@@ -615,14 +615,28 @@
     - GPL-3.0-or-later AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND MPL-2.0 AND PSF-2.0
   categories:
     - Unspecified
+- repo: fedora_45
+  subrepo: updates
+  srcname: ansible
+  binnames:
+    - ansible
+  visiblename: ansible
+  version: 15.0.0~b1
+  origversion: 15.0.0~b1-1.fc45
+  status: outdated
+  summary: Curated set of Ansible collections included in addition to ansible-core
+  licenses:
+    - GPL-3.0-or-later AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND MPL-2.0 AND PSF-2.0
+  categories:
+    - Unspecified
 - repo: fedora_rawhide
   subrepo: development
   srcname: ansible
   binnames:
     - ansible
   visiblename: ansible
-  version: 15.0.0
-  origversion: 15.0.0-1.fc46
+  version: 15.1.0
+  origversion: 15.1.0-1.fc46
   status: newest
   summary: Curated set of Ansible collections included in addition to ansible-core
   licenses:
@@ -756,7 +770,7 @@
 - repo: homebrew
   srcname: ansible
   visiblename: ansible
-  version: 15.0.0
+  version: 15.1.0
   origversion: null
   status: newest
   summary: Automate deployment, configuration, and upgrading
@@ -796,7 +810,7 @@
   visiblename: ansible
   version: 15.0.0
   origversion: 15.0.0+dfsg-1
-  status: newest
+  status: outdated
   maintainers:
     - team+python@tracker.debian.org
     - debian@rocketjump.eu
@@ -1005,8 +1019,8 @@
     - python
 - repo: macports
   srcname: python/py-ansible
-  binname: py311-ansible
-  visiblename: py311-ansible
+  binname: py313-ansible
+  visiblename: py313-ansible
   version: 13.0.0
   origversion: null
   status: outdated
@@ -1019,40 +1033,10 @@
     - GPL-3+
   categories:
     - python
-- repo: nix_unstable
-  srcname: python313Packages.ansible
-  visiblename: ansible
-  version: 14.6.0
-  origversion: null
-  status: outdated
-  summary: Radically simple IT automation
-  maintainers:
-    - git@haris.paris
-    - r@sliwi.org
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - python313Packages
 - repo: macports
   srcname: python/py-ansible
   binname: py312-ansible
   visiblename: py312-ansible
-  version: 13.0.0
-  origversion: null
-  status: outdated
-  summary: SSH-based configuration management and deployment system
-  maintainers:
-    - adfernandes@macports
-    - adfernandes@github
-    - steenzout@github
-  licenses:
-    - GPL-3+
-  categories:
-    - python
-- repo: macports
-  srcname: python/py-ansible
-  binname: py313-ansible
-  visiblename: py313-ansible
   version: 13.0.0
   origversion: null
   status: outdated
@@ -1081,20 +1065,22 @@
     - GPL-3+
   categories:
     - python
-- repo: mageia_10
-  subrepo: core/release
-  srcname: ansible
-  binnames:
-    - ansible
-  visiblename: ansible
-  version: 13.7.0
-  origversion: 13.7.0-1.mga10
-  status: legacy
-  summary: SSH-based configuration management, deployment, and task execution system
+- repo: macports
+  srcname: python/py-ansible
+  binname: py311-ansible
+  visiblename: py311-ansible
+  version: 13.0.0
+  origversion: null
+  status: outdated
+  summary: SSH-based configuration management and deployment system
+  maintainers:
+    - adfernandes@macports
+    - adfernandes@github
+    - steenzout@github
   licenses:
-    - GPLv3
+    - GPL-3+
   categories:
-    - Development/Python
+    - python
 - repo: mageia_10
   subrepo: core/updates
   srcname: ansible
@@ -1104,6 +1090,20 @@
   version: 14.6.0
   origversion: 14.6.0-1.mga10
   status: outdated
+  summary: SSH-based configuration management, deployment, and task execution system
+  licenses:
+    - GPLv3
+  categories:
+    - Development/Python
+- repo: mageia_10
+  subrepo: core/release
+  srcname: ansible
+  binnames:
+    - ansible
+  visiblename: ansible
+  version: 13.7.0
+  origversion: 13.7.0-1.mga10
+  status: legacy
   summary: SSH-based configuration management, deployment, and task execution system
   licenses:
     - GPLv3
@@ -1139,8 +1139,8 @@
   srcname: ansible
   binname: ansible
   visiblename: ansible
-  version: 15.0.0
-  origversion: 15.0.0-1
+  version: 15.1.0
+  origversion: 15.1.0-1
   status: newest
   summary: Official assortment of Ansible collections
   licenses:
@@ -1150,8 +1150,8 @@
   srcname: ansible
   binname: ansible
   visiblename: ansible
-  version: 15.0.0
-  origversion: 15.0.0-1
+  version: 15.1.0
+  origversion: 15.1.0-1
   status: newest
   summary: Official assortment of Ansible collections
   licenses:
@@ -1161,8 +1161,8 @@
   srcname: ansible
   binname: ansible
   visiblename: ansible
-  version: 15.0.0
-  origversion: 15.0.0-1
+  version: 15.1.0
+  origversion: 15.1.0-1
   status: newest
   summary: Official assortment of Ansible collections
   licenses:
@@ -1220,8 +1220,8 @@
   categories:
     - python312Packages
 - repo: nix_stable_25_05
-  srcname: python313Packages.ansible
-  visiblename: python3.13-ansible
+  srcname: python312Packages.ansible
+  visiblename: python3.12-ansible
   version: 11.9.0
   origversion: null
   status: outdated
@@ -1232,10 +1232,10 @@
   licenses:
     - GPL-3.0-or-later
   categories:
-    - python313Packages
+    - python312Packages
 - repo: nix_stable_25_05
-  srcname: python312Packages.ansible
-  visiblename: python3.12-ansible
+  srcname: python313Packages.ansible
+  visiblename: python3.13-ansible
   version: 11.9.0
   origversion: null
   status: outdated
@@ -1246,21 +1246,7 @@
   licenses:
     - GPL-3.0-or-later
   categories:
-    - python312Packages
-- repo: nix_stable_25_11
-  srcname: python312Packages.ansible
-  visiblename: python3.12-ansible
-  version: 13.0.0
-  origversion: null
-  status: outdated
-  summary: Radically simple IT automation
-  maintainers:
-    - nix.dev@haris.paris
-    - r@sliwi.org
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - python312Packages
+    - python313Packages
 - repo: nix_stable_25_11
   srcname: python313Packages.ansible
   visiblename: python3.13-ansible
@@ -1275,20 +1261,20 @@
     - GPL-3.0-or-later
   categories:
     - python313Packages
-- repo: nix_stable_26_05
-  srcname: python313Packages.ansible
-  visiblename: ansible
-  version: 13.7.0
+- repo: nix_stable_25_11
+  srcname: python312Packages.ansible
+  visiblename: python3.12-ansible
+  version: 13.0.0
   origversion: null
   status: outdated
   summary: Radically simple IT automation
   maintainers:
-    - git@haris.paris
+    - nix.dev@haris.paris
     - r@sliwi.org
   licenses:
     - GPL-3.0-or-later
   categories:
-    - python313Packages
+    - python312Packages
 - repo: nix_stable_26_05
   srcname: python314Packages.ansible
   visiblename: ansible
@@ -1303,7 +1289,35 @@
     - GPL-3.0-or-later
   categories:
     - python314Packages
-- repo: nix_unstable
+- repo: nix_stable_26_05
+  srcname: python313Packages.ansible
+  visiblename: ansible
+  version: 13.7.0
+  origversion: null
+  status: outdated
+  summary: Radically simple IT automation
+  maintainers:
+    - git@haris.paris
+    - r@sliwi.org
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - python313Packages
+- repo: nix_stable_26_11
+  srcname: python313Packages.ansible
+  visiblename: ansible
+  version: 14.6.0
+  origversion: null
+  status: outdated
+  summary: Radically simple IT automation
+  maintainers:
+    - git@haris.paris
+    - r@sliwi.org
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - python313Packages
+- repo: nix_stable_26_11
   srcname: python314Packages.ansible
   visiblename: ansible
   version: 14.6.0
@@ -1317,6 +1331,46 @@
     - GPL-3.0-or-later
   categories:
     - python314Packages
+- repo: nix_unstable
+  srcname: python314Packages.ansible
+  visiblename: ansible
+  version: 15.0.0
+  origversion: null
+  status: outdated
+  summary: Radically simple IT automation
+  maintainers:
+    - git@haris.paris
+    - r@sliwi.org
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - python314Packages
+- repo: nix_unstable
+  srcname: python313Packages.ansible
+  visiblename: ansible
+  version: 15.0.0
+  origversion: null
+  status: outdated
+  summary: Radically simple IT automation
+  maintainers:
+    - git@haris.paris
+    - r@sliwi.org
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - python313Packages
+- repo: openbsd
+  srcname: sysutils/ansible
+  binname: ansible
+  visiblename: sysutils/ansible
+  version: 15.0.0
+  origversion: null
+  status: outdated
+  summary: radically simple IT automation
+  maintainers:
+    - pvk@openbsd.org
+  categories:
+    - sysutils
 - repo: parrot
   subrepo: parrot/main
   srcname: ansible
@@ -1348,8 +1402,8 @@
   binnames:
     - ansible
   visiblename: ansible
-  version: 15.0.0
-  origversion: 1:15.0.0-1mamba
+  version: 15.1.0
+  origversion: 1:15.1.0-1mamba
   status: newest
   summary: A radically simple IT automation system
   maintainers:
@@ -1396,8 +1450,8 @@
   binnames:
     - ansible
   visiblename: ansible
-  version: 14.5.0
-  origversion: 14.5.0-1
+  version: 15.0.0
+  origversion: 15.0.0-1
   status: outdated
   summary: SSH-based configuration management, deployment, and task execution system
   maintainers:
@@ -1506,23 +1560,12 @@
   visiblename: ansible
   version: 15.0.0
   origversion: 15.0.0-1.1
-  status: newest
+  status: outdated
   summary: Radically simple IT automation
   licenses:
     - GPL-3.0-or-later
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: ansible
-  binname: ansible
-  visiblename: ansible
-  version: 14.6.0
-  origversion: 14.6.0-1
-  status: outdated
-  summary: Official assortment of Ansible collections
-  licenses:
-    - GPL-3.0-or-later
 - repo: parrot
   subrepo: parrot-updates/main
   srcname: ansible
@@ -1565,7 +1608,7 @@
   srcname: sysutils/ansible
   binname: ansible
   visiblename: sysutils/ansible
-  version: 15.0.0
+  version: 15.1.0
   origversion: null
   status: newest
   summary: SSH-based configuration management, deployment, and task execution
@@ -1591,7 +1634,7 @@
   srcname: ansible
   binname: ansible
   visiblename: ansible
-  version: 15.0.0
+  version: 15.1.0
   origversion: null
   status: newest
   summary: Radically simple IT automation
@@ -1631,8 +1674,8 @@
   binnames:
     - ansible
   visiblename: ansible
-  version: 15.0.0
-  origversion: 15.0.0+dfsg-1
+  version: 15.1.0
+  origversion: 15.1.0+dfsg-1
   status: newest
   maintainers:
     - team+python@tracker.debian.org
@@ -1643,7 +1686,7 @@
   srcname: python-ansible
   binname: python-ansible
   visiblename: python-ansible
-  version: 15.0.0
+  version: 15.1.0
   origversion: null
   status: newest
   summary: Radically simple IT automation (3.14)
@@ -1707,7 +1750,7 @@
   visiblename: ansible
   version: 15.0.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Core components for Ansible
   maintainers:
     - rene@exactco.de
@@ -1805,8 +1848,8 @@
   binnames:
     - ansible
   visiblename: ansible
-  version: 15.0.0
-  origversion: 15.0.0+dfsg-1
+  version: 15.1.0
+  origversion: 15.1.0+dfsg-1
   status: newest
   maintainers:
     - team+python@tracker.debian.org
@@ -1829,7 +1872,7 @@
 - repo: wikidata
   srcname: Q2852503
   visiblename: Ansible
-  version: 2.22.0
+  version: 2.22.1
   origversion: null
   status: outdated
   summary: open-source software platform for remote configuring and managing computers
@@ -1862,13 +1905,13 @@
     - Doc
   vulnerable: true
 - repo: debian_11
-  subrepo: bullseye-security/main
+  subrepo: bullseye/main
   srcname: ansible
   binnames:
     - ansible
   visiblename: ansible
   version: 2.10.7+merged+base+2.10.17
-  origversion: 2.10.7+merged+base+2.10.17+dfsg-0+deb11u4
+  origversion: 2.10.7+merged+base+2.10.17+dfsg-0+deb11u1
   status: outdated
   maintainers:
     - team+python@tracker.debian.org
@@ -1877,13 +1920,13 @@
     - misc
   vulnerable: true
 - repo: debian_11
-  subrepo: bullseye/main
+  subrepo: bullseye-security/main
   srcname: ansible
   binnames:
     - ansible
   visiblename: ansible
   version: 2.10.7+merged+base+2.10.17
-  origversion: 2.10.7+merged+base+2.10.17+dfsg-0+deb11u1
+  origversion: 2.10.7+merged+base+2.10.17+dfsg-0+deb11u4
   status: outdated
   maintainers:
     - team+python@tracker.debian.org
@@ -1960,21 +2003,6 @@
   visiblename: ansible
   version: 2.5.5
   origversion: 2.5.5-6.oe2003sp4
-  status: outdated
-  summary: SSH-based configuration management, deployment, and task execution system
-  licenses:
-    - Python-2.0 and MIT and GPL+
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: openeuler_22_03_lts_sp1
-  srcname: ansible
-  binnames:
-    - ansible
-    - ansible-help
-  visiblename: ansible
-  version: 2.9.27
-  origversion: 2.9.27-2.oe2203sp1
   status: outdated
   summary: SSH-based configuration management, deployment, and task execution system
   licenses:
@@ -2129,13 +2157,13 @@
     - Development/Languages/Python
   vulnerable: true
 - repo: pardus_21
-  subrepo: updates/main
+  subrepo: main
   srcname: ansible
   binnames:
     - ansible
   visiblename: ansible
   version: 2.10.7+merged+base+2.10.17
-  origversion: 2.10.7+merged+base+2.10.17+dfsg-0+deb11u4
+  origversion: 2.10.7+merged+base+2.10.17+dfsg-0+deb11u1
   status: outdated
   maintainers:
     - team+python@tracker.debian.org
@@ -2144,13 +2172,13 @@
     - misc
   vulnerable: true
 - repo: pardus_21
-  subrepo: main
+  subrepo: updates/main
   srcname: ansible
   binnames:
     - ansible
   visiblename: ansible
   version: 2.10.7+merged+base+2.10.17
-  origversion: 2.10.7+merged+base+2.10.17+dfsg-0+deb11u1
+  origversion: 2.10.7+merged+base+2.10.17+dfsg-0+deb11u4
   status: outdated
   maintainers:
     - team+python@tracker.debian.org
@@ -2191,6 +2219,36 @@
   categories:
     - System/Configuration/Other
   vulnerable: true
+- repo: slitaz_i486
+  srcname: ansible
+  binname: ansible
+  visiblename: ansible
+  version: 2.11.6
+  origversion: null
+  status: outdated
+  summary: A radically simple configuration-management engine.
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - GPL3
+  categories:
+    - network
+  vulnerable: true
+- repo: slitaz_x86_64
+  srcname: ansible
+  binname: ansible
+  visiblename: ansible
+  version: 2.11.6
+  origversion: null
+  status: outdated
+  summary: A radically simple configuration-management engine.
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - GPL3
+  categories:
+    - network
+  vulnerable: true
 - repo: ubuntu_14_04
   subrepo: trusty/universe
   srcname: ansible
@@ -2229,24 +2287,6 @@
     - universe/misc
   vulnerable: true
 - repo: ubuntu_16_04
-  subrepo: xenial-updates/universe
-  srcname: ansible
-  binnames:
-    - ansible
-    - ansible-fireball
-    - ansible-node-fireball
-  visiblename: ansible
-  version: 2.0.0.2
-  origversion: 2.0.0.2-2ubuntu1.3
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - hlieberman@setec.io
-    - mvo@debian.org
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_16_04
   subrepo: xenial/universe
   srcname: ansible
   binnames:
@@ -2259,6 +2299,24 @@
   status: outdated
   maintainers:
     - janos@debian.org
+    - hlieberman@setec.io
+    - mvo@debian.org
+  categories:
+    - universe/misc
+  vulnerable: true
+- repo: ubuntu_16_04
+  subrepo: xenial-updates/universe
+  srcname: ansible
+  binnames:
+    - ansible
+    - ansible-fireball
+    - ansible-node-fireball
+  visiblename: ansible
+  version: 2.0.0.2
+  origversion: 2.0.0.2-2ubuntu1.3
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
     - hlieberman@setec.io
     - mvo@debian.org
   categories:
