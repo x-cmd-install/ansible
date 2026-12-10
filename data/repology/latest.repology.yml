@@ -1,9 +1,20 @@
+- repo: openindiana
+  subrepo: hipster
+  srcname: ansible
+  binname: system/management/ansible
+  visiblename: ansible
+  version: 8.7.0
+  origversion: null
+  status: outdated
+  summary: ansible - Radically simple IT automation
+  categories:
+    - System/Administration and Configuration
 - repo: aixtoolbox
   srcname: ansible
   visiblename: ansible
-  version: 12.1.0
-  origversion: 12.1.0-1
-  status: legacy
+  version: 12.3.0
+  origversion: 12.3.0-1
+  status: outdated
   summary: Curated set of Ansible collections included in addition to ansible-core
   licenses:
     - GPLv3+
@@ -12,9 +23,9 @@
 - repo: aixtoolbox
   srcname: ansible
   visiblename: ansible
-  version: 12.3.0
-  origversion: 12.3.0-1
-  status: outdated
+  version: 12.1.0
+  origversion: 12.1.0-1
+  status: legacy
   summary: Curated set of Ansible collections included in addition to ansible-core
   licenses:
     - GPLv3+
@@ -46,16 +57,6 @@
     - fabian@affolter-engineering.ch
   licenses:
     - GPL-3.0-or-later
-- repo: crux_38
-  subrepo: contrib
-  srcname: ansible
-  visiblename: ansible
-  version: 14.6.0
-  origversion: null
-  status: outdated
-  summary: Radically simple IT automation
-  maintainers:
-    - tbier@posteo.de
 - repo: alpine_3_19
   subrepo: community
   srcname: ansible
@@ -329,6 +330,16 @@
   summary: Ansible is a radically simple IT automation engine that automates cloud provisioning, configuration management, application deployment, intra-service orchestration, and many other IT needs.
   licenses:
     - GPL-3
+- repo: crux_38
+  subrepo: contrib
+  srcname: ansible
+  visiblename: ansible
+  version: 14.6.0
+  origversion: null
+  status: outdated
+  summary: Radically simple IT automation
+  maintainers:
+    - tbier@posteo.de
 - repo: debian_12
   subrepo: bookworm/main
   srcname: ansible
@@ -386,18 +397,6 @@
   categories:
     - misc
 - repo: deepin_25
-  subrepo: main
-  srcname: ansible
-  binnames:
-    - ansible
-  visiblename: ansible
-  version: 12.0.0
-  origversion: 12.0.0+dfsg-0+deb13u1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - debian@rocketjump.eu
-- repo: deepin_25
   subrepo: community
   srcname: ansible
   binnames:
@@ -411,6 +410,18 @@
     - debian@rocketjump.eu
   categories:
     - admin
+- repo: deepin_25
+  subrepo: main
+  srcname: ansible
+  binnames:
+    - ansible
+  visiblename: ansible
+  version: 12.0.0
+  origversion: 12.0.0+dfsg-0+deb13u1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - debian@rocketjump.eu
 - repo: devuan_unstable
   subrepo: unstable/main
   srcname: ansible
@@ -518,20 +529,6 @@
   categories:
     - Unspecified
 - repo: fedora_42
-  subrepo: updates
-  srcname: ansible
-  binnames:
-    - ansible
-  visiblename: ansible
-  version: 11.12.0
-  origversion: 11.12.0-1.fc42
-  status: outdated
-  summary: Curated set of Ansible collections included in addition to ansible-core
-  licenses:
-    - GPL-3.0-or-later AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND MPL-2.0 AND PSF-2.0
-  categories:
-    - Unspecified
-- repo: fedora_42
   subrepo: release
   srcname: ansible
   binnames:
@@ -540,6 +537,20 @@
   version: 11.3.0
   origversion: 11.3.0-1.fc42
   status: legacy
+  summary: Curated set of Ansible collections included in addition to ansible-core
+  licenses:
+    - GPL-3.0-or-later AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND MPL-2.0 AND PSF-2.0
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: updates
+  srcname: ansible
+  binnames:
+    - ansible
+  visiblename: ansible
+  version: 11.12.0
+  origversion: 11.12.0-1.fc42
+  status: outdated
   summary: Curated set of Ansible collections included in addition to ansible-core
   licenses:
     - GPL-3.0-or-later AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND MIT AND MPL-2.0 AND PSF-2.0
@@ -681,6 +692,13 @@
     - GPL-3+
   categories:
     - app-admin
+- repo: homebrew
+  srcname: ansible@12
+  visiblename: ansible@12
+  version: 12.3.0
+  origversion: null
+  status: legacy
+  summary: Automate deployment, configuration, and upgrading
 - repo: gentoo
   srcname: app-admin/ansible
   visiblename: app-admin/ansible
@@ -785,13 +803,6 @@
   srcname: ansible@10
   visiblename: ansible@10
   version: 10.7.0
-  origversion: null
-  status: legacy
-  summary: Automate deployment, configuration, and upgrading
-- repo: homebrew
-  srcname: ansible@12
-  visiblename: ansible@12
-  version: 12.3.0
   origversion: null
   status: legacy
   summary: Automate deployment, configuration, and upgrading
@@ -933,6 +944,19 @@
     - GPL-3+
   categories:
     - app-admin
+- repo: nix_stable_24_11
+  srcname: python311Packages.ansible
+  visiblename: python3.11-ansible
+  version: 10.4.0
+  origversion: null
+  status: outdated
+  summary: Radically simple IT automation
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - python311Packages
 - repo: liguros_develop
   srcname: app-admin/ansible
   visiblename: app-admin/ansible
@@ -1019,22 +1043,6 @@
     - python
 - repo: macports
   srcname: python/py-ansible
-  binname: py313-ansible
-  visiblename: py313-ansible
-  version: 13.0.0
-  origversion: null
-  status: outdated
-  summary: SSH-based configuration management and deployment system
-  maintainers:
-    - adfernandes@macports
-    - adfernandes@github
-    - steenzout@github
-  licenses:
-    - GPL-3+
-  categories:
-    - python
-- repo: macports
-  srcname: python/py-ansible
   binname: py312-ansible
   visiblename: py312-ansible
   version: 13.0.0
@@ -1051,8 +1059,8 @@
     - python
 - repo: macports
   srcname: python/py-ansible
-  binname: py314-ansible
-  visiblename: py314-ansible
+  binname: py313-ansible
+  visiblename: py313-ansible
   version: 13.0.0
   origversion: null
   status: outdated
@@ -1069,6 +1077,22 @@
   srcname: python/py-ansible
   binname: py311-ansible
   visiblename: py311-ansible
+  version: 13.0.0
+  origversion: null
+  status: outdated
+  summary: SSH-based configuration management and deployment system
+  maintainers:
+    - adfernandes@macports
+    - adfernandes@github
+    - steenzout@github
+  licenses:
+    - GPL-3+
+  categories:
+    - python
+- repo: macports
+  srcname: python/py-ansible
+  binname: py314-ansible
+  visiblename: py314-ansible
   version: 13.0.0
   origversion: null
   status: outdated
@@ -1168,8 +1192,8 @@
   licenses:
     - spdx:GPL-3.0-or-later
 - repo: nix_stable_24_05
-  srcname: python312Packages.ansible
-  visiblename: python3.12-ansible
+  srcname: python311Packages.ansible
+  visiblename: python3.11-ansible
   version: 9.5.1
   origversion: null
   status: outdated
@@ -1179,10 +1203,10 @@
   licenses:
     - GPL-3.0-or-later
   categories:
-    - python312Packages
+    - python311Packages
 - repo: nix_stable_24_05
-  srcname: python311Packages.ansible
-  visiblename: python3.11-ansible
+  srcname: python312Packages.ansible
+  visiblename: python3.12-ansible
   version: 9.5.1
   origversion: null
   status: outdated
@@ -1192,20 +1216,7 @@
   licenses:
     - GPL-3.0-or-later
   categories:
-    - python311Packages
-- repo: nix_stable_24_11
-  srcname: python311Packages.ansible
-  visiblename: python3.11-ansible
-  version: 10.4.0
-  origversion: null
-  status: outdated
-  summary: Radically simple IT automation
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - python311Packages
+    - python312Packages
 - repo: nix_stable_24_11
   srcname: python312Packages.ansible
   visiblename: python3.12-ansible
@@ -1248,20 +1259,6 @@
   categories:
     - python313Packages
 - repo: nix_stable_25_11
-  srcname: python313Packages.ansible
-  visiblename: python3.13-ansible
-  version: 13.0.0
-  origversion: null
-  status: outdated
-  summary: Radically simple IT automation
-  maintainers:
-    - nix.dev@haris.paris
-    - r@sliwi.org
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - python313Packages
-- repo: nix_stable_25_11
   srcname: python312Packages.ansible
   visiblename: python3.12-ansible
   version: 13.0.0
@@ -1275,20 +1272,20 @@
     - GPL-3.0-or-later
   categories:
     - python312Packages
-- repo: nix_stable_26_05
-  srcname: python314Packages.ansible
-  visiblename: ansible
-  version: 13.7.0
+- repo: nix_stable_25_11
+  srcname: python313Packages.ansible
+  visiblename: python3.13-ansible
+  version: 13.0.0
   origversion: null
   status: outdated
   summary: Radically simple IT automation
   maintainers:
-    - git@haris.paris
+    - nix.dev@haris.paris
     - r@sliwi.org
   licenses:
     - GPL-3.0-or-later
   categories:
-    - python314Packages
+    - python313Packages
 - repo: nix_stable_26_05
   srcname: python313Packages.ansible
   visiblename: ansible
@@ -1303,6 +1300,20 @@
     - GPL-3.0-or-later
   categories:
     - python313Packages
+- repo: nix_stable_26_05
+  srcname: python314Packages.ansible
+  visiblename: ansible
+  version: 13.7.0
+  origversion: null
+  status: outdated
+  summary: Radically simple IT automation
+  maintainers:
+    - git@haris.paris
+    - r@sliwi.org
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - python314Packages
 - repo: nix_stable_26_11
   srcname: python313Packages.ansible
   visiblename: ansible
@@ -1332,20 +1343,6 @@
   categories:
     - python314Packages
 - repo: nix_unstable
-  srcname: python314Packages.ansible
-  visiblename: ansible
-  version: 15.0.0
-  origversion: null
-  status: outdated
-  summary: Radically simple IT automation
-  maintainers:
-    - git@haris.paris
-    - r@sliwi.org
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - python314Packages
-- repo: nix_unstable
   srcname: python313Packages.ansible
   visiblename: ansible
   version: 15.0.0
@@ -1359,6 +1356,20 @@
     - GPL-3.0-or-later
   categories:
     - python313Packages
+- repo: nix_unstable
+  srcname: python314Packages.ansible
+  visiblename: ansible
+  version: 15.0.0
+  origversion: null
+  status: outdated
+  summary: Radically simple IT automation
+  maintainers:
+    - git@haris.paris
+    - r@sliwi.org
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - python314Packages
 - repo: openbsd
   srcname: sysutils/ansible
   binname: ansible
@@ -1371,31 +1382,6 @@
     - pvk@openbsd.org
   categories:
     - sysutils
-- repo: parrot
-  subrepo: parrot/main
-  srcname: ansible
-  binnames:
-    - ansible
-  visiblename: ansible
-  version: 12.0.0
-  origversion: 12.0.0+dfsg-0+deb13u1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - debian@rocketjump.eu
-  categories:
-    - misc
-- repo: openindiana
-  subrepo: hipster
-  srcname: ansible
-  binname: system/management/ansible
-  visiblename: ansible
-  version: 8.7.0
-  origversion: null
-  status: outdated
-  summary: ansible - Radically simple IT automation
-  categories:
-    - System/Administration and Configuration
 - repo: openmamba
   subrepo: base
   srcname: ansible
@@ -1461,6 +1447,18 @@
   categories:
     - Development/Python
 - repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: ansible
+  visiblename: ansible
+  version: 9.4.0
+  origversion: 9.4.0-bp156.1.2
+  status: legacy
+  summary: Radically simple IT automation
+  licenses:
+    - GPL-3.0+
+  categories:
+    - Unspecified
+- repo: opensuse_leap_15_6
   subrepo: updates/sle
   srcname: ansible
   visiblename: ansible
@@ -1482,18 +1480,6 @@
   summary: Radically simple IT automation
   licenses:
     - GPL-3.0-or-later
-  categories:
-    - Unspecified
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: ansible
-  visiblename: ansible
-  version: 9.4.0
-  origversion: 9.4.0-bp156.1.2
-  status: legacy
-  summary: Radically simple IT automation
-  licenses:
-    - GPL-3.0+
   categories:
     - Unspecified
 - repo: opensuse_tumbleweed
@@ -1568,6 +1554,20 @@
     - Unspecified
 - repo: parrot
   subrepo: parrot-updates/main
+  srcname: ansible
+  binnames:
+    - ansible
+  visiblename: ansible
+  version: 12.0.0
+  origversion: 12.0.0+dfsg-0+deb13u1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - debian@rocketjump.eu
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot/main
   srcname: ansible
   binnames:
     - ansible
@@ -1725,7 +1725,7 @@
   srcname: ansible
   binname: ansible
   visiblename: ansible
-  version: 2.22.0
+  version: 2.22.1
   origversion: null
   status: outdated
   summary: Ansible is a radically simple IT automation system
@@ -1905,13 +1905,13 @@
     - Doc
   vulnerable: true
 - repo: debian_11
-  subrepo: bullseye/main
+  subrepo: bullseye-security/main
   srcname: ansible
   binnames:
     - ansible
   visiblename: ansible
   version: 2.10.7+merged+base+2.10.17
-  origversion: 2.10.7+merged+base+2.10.17+dfsg-0+deb11u1
+  origversion: 2.10.7+merged+base+2.10.17+dfsg-0+deb11u4
   status: outdated
   maintainers:
     - team+python@tracker.debian.org
@@ -1920,13 +1920,13 @@
     - misc
   vulnerable: true
 - repo: debian_11
-  subrepo: bullseye-security/main
+  subrepo: bullseye/main
   srcname: ansible
   binnames:
     - ansible
   visiblename: ansible
   version: 2.10.7+merged+base+2.10.17
-  origversion: 2.10.7+merged+base+2.10.17+dfsg-0+deb11u4
+  origversion: 2.10.7+merged+base+2.10.17+dfsg-0+deb11u1
   status: outdated
   maintainers:
     - team+python@tracker.debian.org
@@ -1985,6 +1985,21 @@
     - GPL-3.0
   categories:
     - Unspecified
+  vulnerable: true
+- repo: pardus_21
+  subrepo: main
+  srcname: ansible
+  binnames:
+    - ansible
+  visiblename: ansible
+  version: 2.10.7+merged+base+2.10.17
+  origversion: 2.10.7+merged+base+2.10.17+dfsg-0+deb11u1
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - debian@rocketjump.eu
+  categories:
+    - misc
   vulnerable: true
 - repo: openeuler_20_03_lts_sp3
   srcname: ansible
@@ -2131,19 +2146,6 @@
     - Development/Languages/Python
   vulnerable: true
 - repo: opensuse_leap_15_6
-  subrepo: updates/sle
-  srcname: ansible
-  visiblename: ansible
-  version: 2.9.27
-  origversion: 2.9.27-150000.1.20.1
-  status: legacy
-  summary: SSH-based configuration management, deployment, and task execution system
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Development/Languages/Python
-  vulnerable: true
-- repo: opensuse_leap_15_6
   subrepo: main/oss
   srcname: ansible
   visiblename: ansible
@@ -2156,20 +2158,18 @@
   categories:
     - Development/Languages/Python
   vulnerable: true
-- repo: pardus_21
-  subrepo: main
+- repo: opensuse_leap_15_6
+  subrepo: updates/sle
   srcname: ansible
-  binnames:
-    - ansible
   visiblename: ansible
-  version: 2.10.7+merged+base+2.10.17
-  origversion: 2.10.7+merged+base+2.10.17+dfsg-0+deb11u1
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - debian@rocketjump.eu
+  version: 2.9.27
+  origversion: 2.9.27-150000.1.20.1
+  status: legacy
+  summary: SSH-based configuration management, deployment, and task execution system
+  licenses:
+    - GPL-3.0-or-later
   categories:
-    - misc
+    - Development/Languages/Python
   vulnerable: true
 - repo: pardus_21
   subrepo: updates/main
