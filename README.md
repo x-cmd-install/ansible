@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 71,713 · **Forks**: 24,355 · **Open issues**: 33,560 · **Contributors**: 5,556
+- **Stars**: 71,718 · **Forks**: 24,362 · **Open issues**: 33,560 · **Contributors**: 5,556
 
 ## Totals (cumulative)
 
-- **Releases**: 283 · **Merged PRs**: 40375 · **Open PRs**: 384 · **Closed issues**: 33020 · **Open issues**: 540 · **Commits**: 55650
+- **Releases**: 283 · **Merged PRs**: 40375 · **Open PRs**: 388 · **Closed issues**: 33020 · **Open issues**: 540 · **Commits**: 55650
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 6 | 36 | 55 | 13 | 19 | 25 |
-| last60d | 2026-10-14 | 16 | 153 | 79 | 58 | 29 | 77 |
-| 90d | 2026-09-14 | 25 | 244 | 106 | 71 | 39 | 111 |
-| last180d | 2026-06-16 | 46 | 411 | 164 | 124 | 57 | 211 |
-| 360d | 2025-12-18 | 92 | 816 | 221 | 239 | 89 | 453 |
-| last720d | 2024-12-23 | 100 | 1748 | 266 | 720 | 189 | 921 |
+| 30d | 2026-11-14 | 6 | 36 | 58 | 13 | 18 | 25 |
+| last60d | 2026-10-15 | 16 | 152 | 81 | 58 | 29 | 77 |
+| 90d | 2026-09-15 | 25 | 240 | 108 | 70 | 38 | 111 |
+| last180d | 2026-06-17 | 46 | 411 | 166 | 123 | 57 | 211 |
+| 360d | 2025-12-19 | 92 | 816 | 225 | 239 | 88 | 453 |
+| last720d | 2024-12-24 | 100 | 1748 | 270 | 720 | 189 | 921 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for ansible lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:20:35Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:10:50Z._
