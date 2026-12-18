@@ -14,12 +14,12 @@ x install ansible
 
 ## Code insight
 
-Total: **318,378** lines of code across **4430** files in the top 5 languages.
+Total: **318,507** lines of code across **4432** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 198,177 | 18,544 | 48,698 | 1847 |
-| Yaml | 83,858 | 3,436 | 10,098 | 2110 |
+| Python | 198,193 | 18,547 | 48,701 | 1847 |
+| Yaml | 83,971 | 3,436 | 10,116 | 2112 |
 | PowerShell | 17,822 | 2,320 | 2,473 | 189 |
 | CSharp | 6,027 | 414 | 885 | 18 |
 | Sh | 5,599 | 1,488 | 2,220 | 266 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.22.1` (2026-11-30)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 71,764 · **Forks**: 24,341 · **Open issues**: 33,562 · **Contributors**: 5,556
+- **Stars**: 71,797 · **Forks**: 24,338 · **Open issues**: 33,564 · **Contributors**: 5,557
 
 ## Totals (cumulative)
 
-- **Releases**: 283 · **Merged PRs**: 40380 · **Open PRs**: 382 · **Closed issues**: 33025 · **Open issues**: 537 · **Commits**: 55650
+- **Releases**: 283 · **Merged PRs**: 40382 · **Open PRs**: 382 · **Closed issues**: 33027 · **Open issues**: 537 · **Commits**: 55652
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 6 | 37 | 50 | 13 | 18 | 25 |
-| last60d | 2026-10-18 | 16 | 154 | 73 | 57 | 29 | 77 |
-| 90d | 2026-09-18 | 25 | 237 | 101 | 69 | 39 | 111 |
-| last180d | 2026-06-20 | 41 | 401 | 161 | 120 | 59 | 211 |
-| 360d | 2025-12-22 | 92 | 821 | 219 | 239 | 90 | 453 |
-| last720d | 2024-12-27 | 100 | 1751 | 264 | 720 | 188 | 921 |
+| 30d | 2026-11-18 | 6 | 35 | 52 | 12 | 19 | 28 |
+| last60d | 2026-10-19 | 16 | 150 | 75 | 57 | 31 | 80 |
+| 90d | 2026-09-19 | 24 | 238 | 103 | 69 | 41 | 114 |
+| last180d | 2026-06-21 | 41 | 402 | 162 | 120 | 60 | 214 |
+| 360d | 2025-12-23 | 92 | 822 | 220 | 237 | 92 | 456 |
+| last720d | 2024-12-28 | 100 | 1753 | 264 | 721 | 189 | 923 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for ansible lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:23:36Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:14:50Z._
