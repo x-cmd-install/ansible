@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.22.1"
   latestRelease: "v2.22.1"
   latestPrerelease: "v2.20.12rc1"
-  collectedAt: 2027-01-01T06:47:25Z
+  collectedAt: 2027-01-02T05:59:05Z
 timeline:
   created: 2012-03-06
   lastCommit: 2026-12-31
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-11-30
   lastPrerelease: 2026-11-23
 popularity:
-  star: 72268
+  star: 72300
   watcher: 1929
   fork: 24347
   release: 283
   contributor: 5557
-  pullRequest: 54196
-  issue: 33578
+  pullRequest: 54200
+  issue: 33579
 language:
   Python: 9828713
   PowerShell: 849749
@@ -33,63 +33,63 @@ language:
 totalBytes: 11385365
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 21
+    mergedPR: 20
     openPR: 78
     closedIssue: 3
-    openIssue: 21
+    openIssue: 22
     commit: 23
   last60d:
-    since: 2026-11-02
-    release: 12
-    mergedPR: 79
-    openPR: 110
-    closedIssue: 21
-    openIssue: 39
+    since: 2026-11-03
+    release: 6
+    mergedPR: 73
+    openPR: 112
+    closedIssue: 20
+    openIssue: 40
     commit: 62
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 20
     mergedPR: 201
-    openPR: 141
+    openPR: 145
     closedIssue: 67
-    openIssue: 49
+    openIssue: 50
     commit: 107
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 41
-    mergedPR: 390
-    openPR: 200
+    mergedPR: 387
+    openPR: 203
     closedIssue: 113
-    openIssue: 70
+    openIssue: 71
     commit: 208
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 92
-    mergedPR: 823
-    openPR: 264
-    closedIssue: 237
-    openIssue: 101
+    mergedPR: 814
+    openPR: 268
+    closedIssue: 235
+    openIssue: 102
     commit: 450
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
-    mergedPR: 1740
-    openPR: 306
+    mergedPR: 1739
+    openPR: 310
     closedIssue: 713
-    openIssue: 195
-    commit: 912
+    openIssue: 196
+    commit: 911
 total:
   release: 283
   mergedPR: 40394
-  openPR: 423
+  openPR: 427
   closedIssue: 33031
-  openIssue: 547
+  openIssue: 548
   commit: 55658
 ---
 path: /home/runner/.x-repo/github.com/ansible/ansible
-collectedAt: 2027-01-01T06:47:54Z
+collectedAt: 2027-01-02T05:59:32Z
 loc:
   Python:
     code: 198271
